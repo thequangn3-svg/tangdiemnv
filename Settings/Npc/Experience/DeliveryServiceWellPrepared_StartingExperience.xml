@@ -1,0 +1,41 @@
+<Experiences>
+  <List>
+    <Experience Name="WellPreparedPoints1" Group="WellPreparedPoints">
+      <DisplayName>Chuẩn Bị Sơ Sài</DisplayName>
+      <Desc>Vài giờ trước khi môn phái bị tấn công, bạn đã trông thấy các trinh sát địch từ xa. Những tin đồn gần đây về động tĩnh của kẻ thù khiến bạn cảm thấy sắp xảy ra một biến cố nghiêm trọng. Bạn đã kịp chuẩn bị thêm cho kế hoạch sinh tồn của mình.\n\n\n[size=10]Nhận được: [color=#D06508]+4 Điểm Khởi Đầu Bổ Sung.[/color][/size]</Desc>
+      <Point>-4</Point>
+    </Experience>
+
+    <Experience Name="WellPreparedPoints2" Group="WellPreparedPoints">
+      <DisplayName>Chuẩn Bị Tạm Ổn</DisplayName>
+      <Desc>Bạn là một trong những đệ tử được tín nhiệm để làm việc gần gũi với các trưởng lão. Đêm đó, bạn vô tình nghe được các trưởng lão đang bàn bạc về mối nguy cận kề và khả năng diệt môn. Không chần chừ, bạn bắt đầu chuẩn bị kế hoạch rút lui. Bạn đã kịp chuẩn bị từ vài ngày trước khi cuộc tấn công diễn ra.\n\n\n[size=10]Nhận được: [color=#D06508]+14 Điểm Khởi Đầu Bổ Sung.[/color][/size]</Desc>
+      <Point>-14</Point>
+    </Experience>
+
+    <Experience Name="WellPreparedPoints3" Group="WellPreparedPoints">
+      <DisplayName>Chuẩn Bị Kỹ Càng</DisplayName>
+      <Desc>Vài tháng trước, khi đang làm nhiệm vụ cho môn phái tại một ngôi làng bên ngoài, một đồng môn đã báo cáo về tin đồn một cuộc tấn công có thể xảy ra sau khi họ đi trinh sát. Tin tức mới nhất về sức mạnh của kẻ địch tăng đột ngột khiến bạn cảm thấy bất an, lập tức bạn chuẩn bị mọi thứ để rút lui.\n\n\n[size=10]Nhận được: [color=#D06508]+34 Điểm Khởi Đầu Bổ Sung.[/color][/size]</Desc>
+      <Point>-34</Point>
+    </Experience>
+
+    <Experience Name="WellPreparedPoints4" Group="WellPreparedPoints">
+      <DisplayName>Tiên Tri Linh Cảm</DisplayName>
+      <Desc>Bạn có một cơn ác mộng trong đó bạn chết dưới tay kẻ địch của môn phái. Giấc mơ chân thực đến mức mọi thứ sau khi tỉnh dậy đều trùng khớp hoàn toàn với những gì bạn thấy. Bạn nhận ra đó không phải mơ — bạn còn 2 năm trước khi cuộc tấn công diễn ra, và từng ấy là quá đủ.\n\n\n[size=10]Nhận được: [color=#D06508]+74 Điểm Khởi Đầu Bổ Sung.[/color][/size]</Desc>
+      <Point>-74</Point>
+    </Experience>
+
+    <Experience Name="MoreDisciples1" Group="WellPreparedMoreDisciples">
+      <DisplayName>Bằng Hữu Đồng Môn</DisplayName>
+      <Desc>Những gian khó và khoảnh khắc hạnh phúc cùng nhau tại môn phái đã gắn kết bạn với vài đệ tử khác. Họ tin tưởng bạn và quyết định cùng bạn chạy trốn khỏi đại nạn.\n\n\n[size=10]Nhận được: [color=#D06508]+3 Đệ Tử Khởi Đầu Bổ Sung.[/color][/size]</Desc>
+      <Point>8</Point>
+      <NpcSlot>3</NpcSlot>
+    </Experience>
+
+    <Experience Name="MoreDisciples2" Group="WellPreparedMoreDisciples">
+      <DisplayName>Bạn Bè Và Người Đi Theo</DisplayName>
+      <Desc>Khi bạn đang bàn bạc với bạn bè về kế hoạch rời khỏi môn phái do mối nguy sắp tới, một số đệ tử khác vô tình nghe được và quyết định đi theo bạn.\n\n\n[size=10]Nhận được: [color=#D06508]+4 Đệ Tử Khởi Đầu Bổ Sung.[/color][/size]</Desc>
+      <Point>12</Point>
+      <NpcSlot>4</NpcSlot>
+    </Experience>
+  </List>
+</Experiences>
